@@ -2,43 +2,70 @@
 get_header(); ?>
 <?php if (have_posts()) : while (have_posts()) : the_post(); ?>
 
-<div class="about-section-1 index-section-4"
-    style="background-image: url(<?php the_field("section_1_background_image");?>)">
-    <img src="<?php the_field("section_1_background_image");?>" alt="" style="visibility: hidden; width: 100%;">
-    <div class="about-section-1-description">
-        <div class="container">
-            <div class="row about-section-content">
-                <div class="col-md-6 about-section-1-content">
-                    <h2><?php the_field('section_1_title'); ?></h2>
-                    <?php the_field('section_1_content'); ?>
+<div class="about-page-section">
+    <div class="about-section-1">
+        <div class="common-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 mx-auto">
+                        <h2><?php the_field("section_1_title");?></h2>
+                        <?php the_field("section_1_content");?>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
-</div>
 
-<div class="container">
-    <div class="row about-section-2 about-section-content">
-        <div class="col-md-12">
-            <h2><?php the_field("section_2_title");?></h2>
+
+    <div class="about-section-2">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <h2><?php the_field("section_2_title");?></h2>
+                    <?php the_field("section_2_content");?>
+                </div>
+            </div>
         </div>
-        <div class="col-md-6 about-section-2-left">
-            <?php the_field("section_2_left_content");?>
-        </div>
-        <div class="col-md-6 about-section-2-right">
-            <?php the_field("section_2_right_content");?>
-        </div>
+        <div class="about-section-2-bg"></div>
     </div>
-    <div class="row popup-section">
-        <div class="col-md-10 mx-auto">
-            <div class="email-cards section-3-image">
-                <img src="<?php the_field("popup_image");?>" alt="">
-                <div class="email-card-paly">
-                    <a data-fancybox="" href="<?php the_field("popup_video");?>" class="glightbox play-btn"></a>
+
+    <div class="about-section-3">
+        <div class="container">
+            <div class="row about-section-3-description">
+                <div class="col-md-8 mx-auto about-section-3-desc">
+                    <div class="row about-section-3-content">
+                        <div class="col-md-4 about-section-3-left">
+                            <?php
+                                        $alt_text = get_field('section_3_image');
+
+                                        if (!empty($alt_text)) : ?>
+                            <img src="<?php echo esc_url($alt_text['url']); ?>"
+                                title="<?php echo esc_attr($alt_text['title']); ?>"
+                                alt="<?php echo esc_attr($alt_text['caption']); ?>" />
+                            <?php endif; ?>
+                        </div>
+                        <div class="col-md-8 about-section-3-right">
+                            <h2><?php the_field("section_3_title");?></h2>
+                            <?php the_field("section_3_content");?>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
+
+    <div class="about-section-4">
+        <div class="container">
+            <div class="row about-section-4-description">
+                <div class="col-md-8 mx-auto">
+                    <span><?php the_field("section_4_heading");?></span>
+                    <h2><?php the_field("section_4_title");?></h2>
+                    <?php the_field("section_4_content");?>
+                </div>
+            </div>
+        </div>
+    </div>
+
 </div>
 
 <?php get_template_part("footer-bottom");?>
