@@ -1,5 +1,43 @@
 <!-- footer -->
 <?php wp_footer();?>
+
+<?php $option = get_field('footer_background_image_option_button');
+  if ($option == "Show") { ?>
+<div class="footer-bg-image-section">
+    <div class="index-section-4-bg" style="background-image: url('<?php the_field('footer_background_image'); ?>');">
+        <img src="<?php the_field('footer_background_image'); ?>" alt="" style="visibility: hidden; width: 100%;">
+        <div class="index-section-4-description">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-5 col-lg-6 col-md-7 index-section-4-content">
+                        <h2><?php the_field('footer_background_image_title'); ?></h2>
+                        <?php the_field('footer_background_image_content'); ?>
+
+                        <?php
+                                            $link = get_field('footer_background_image_button');
+                                            if ($link) :
+                                                $link_url = $link['url'];
+                                                $link_title = $link['title'];
+                                                $link_target = $link['target'] ? $link['target'] : '_self';
+                                            ?>
+                        <div class="home-button">
+                            <a href="<?php echo esc_url($link_url); ?>" target="<?php echo esc_attr($link_target); ?>">
+                                <?php echo esc_html($link_title); ?>
+                            </a>
+                        </div>
+                        <?php endif; ?>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bg-gradient"></div>
+    </div>
+</div>
+
+<?php } if ($option == "Hide") { ?>
+<?php } ?>
+
+
 <footer>
 
     <div class="footer-story-section">

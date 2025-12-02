@@ -80,7 +80,7 @@ get_header(); ?>
         <div class="common-section">
             <div class="container">
                 <div class="row index-section-3-description">
-                    <div class="col-md-5 index-section-3-left">
+                    <div class="col-md-5 order-md-1 order-12 index-section-3-left">
                         <div class="index-section-3-left-image">
                             <?php
                                         $alt_text = get_field('index_section_3_image');
@@ -92,7 +92,7 @@ get_header(); ?>
                             <?php endif; ?>
                         </div>
                     </div>
-                    <div class="col-md-7 index-section-3-right">
+                    <div class="col-md-7 order-md-12 order-1 index-section-3-right">
                         <div class="index-section-3-right-description">
 
                             <span><?php the_field('index_section_3_heading'); ?></span>
@@ -129,7 +129,7 @@ get_header(); ?>
                 <div class="index-section-4-description">
                     <div class="container">
                         <div class="row">
-                            <div class="col-md-5 index-section-4-content">
+                            <div class="col-xl-5 col-lg-6 col-md-7 index-section-4-content">
                                 <span><?php the_field('section_4_heading'); ?></span>
                                 <h2><?php the_field('section_4_title'); ?></h2>
                                 <?php the_field('section_4_content'); ?>

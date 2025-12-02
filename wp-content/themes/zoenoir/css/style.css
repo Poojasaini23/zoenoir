@@ -24,11 +24,13 @@ a {
   color: black;
 }
 
+ul li,
+ol li,
 p {
   color: #000;
   font-size: 20px;
   font-family: "Roboto";
-  font-weight: 100;
+  font-weight: 300;
   line-height: 1.3;
 }
 
@@ -142,6 +144,7 @@ a.navbar-brand {
 
 div#navbarMobile {
   justify-content: flex-end;
+  height: 100%;
 }
 
 .navbar-light {
@@ -235,6 +238,22 @@ header .sub-menu .menu-item a:hover {
 
 /*FOOTER*/
 
+.footer-bg-image-section .index-section-4-description {
+  top: unset;
+  transform: translateY(0);
+  bottom: 55px;
+  z-index: 1;
+}
+
+.footer-bg-gradient {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 450px;
+  background-image: linear-gradient(0deg, #000000a1, transparent);
+}
+
 footer {
   padding: 120px 0px 0px;
 }
@@ -301,7 +320,7 @@ footer {
   font-size: 18px;
   color: #fff;
   font-family: "Roboto";
-  font-weight: 100;
+  font-weight: 300;
   line-height: 1.3;
 }
 
@@ -324,7 +343,7 @@ footer {
   margin-bottom: 0px;
   color: #fff;
   font-family: "Roboto";
-  font-weight: 100;
+  font-weight: 300;
   line-height: 1.3;
 }
 
@@ -417,7 +436,7 @@ footer {
   font-size: 28px;
   color: #fff;
   font-family: "Roboto";
-  font-weight: 100;
+  font-weight: 300;
 }
 
 .home-button-orange {
@@ -480,7 +499,7 @@ footer {
   top: 0px;
   left: 0;
   right: 0;
-  height: 1208px;
+  height: 1250px;
   z-index: -1;
 }
 
@@ -672,6 +691,211 @@ span {
 
 /* About Page */
 
+/* Athlete Empowerment Page */
+
+.athlete-section-2 {
+  background: #f2efea;
+}
+
+.athlete-section-2 .common-section {
+  padding-bottom: 0px;
+}
+
+.athlete-section-2-top {
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.athlete-section-2-bottom .index-section-2-left-desc {
+  margin-top: 0px;
+  width: unset;
+  margin-right: 70px;
+}
+
+.athlete-section-2-bottom .index-section-2-left-content:last-child,
+.athlete-section-2-bottom
+  .index-section-2-left-content:last-child
+  .index-section-2-left-contents
+  p,
+.athlete-section-2-bottom
+  .index-section-2-left-content:last-child
+  .index-section-2-left-contents {
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+}
+
+.athlete-section-2-right-description {
+  transform: translateY(70px);
+  position: relative;
+  z-index: 1;
+}
+
+/* Athlete Empowerment Page */
+
+/* Women Empowerment Page */
+
+.women-empowerment-section-1-description span {
+  font-size: 100px;
+  line-height: 100px;
+}
+
+.women-empowerment-section-1-description h2 {
+  margin-bottom: 50px;
+}
+
+.women-empowerment-section-2 {
+  background: #f2efea;
+}
+
+.women-empowerment-section-3-top-content {
+  text-align: center;
+}
+
+.community-advocate-page-section .women-empowerment-section-1-description p,
+.women-empowerment-section-3-bottom-content p,
+.women-empowerment-section-3-top-content p {
+  width: 80%;
+  margin: auto;
+}
+
+.women-empowerment-section-3-top-content h2 {
+  margin: 50px 0px;
+  font-size: 75px;
+}
+
+.women-empowerment-section-3-right-desc {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.women-empowerment-section-3-right-desc ol li strong,
+.women-empowerment-section-3-right-desc p strong {
+  font-weight: 700;
+}
+
+.women-empowerment-section-3-right-desc ol {
+  list-style: none;
+  padding-left: 0px;
+  margin-bottom: 0px;
+}
+
+.women-empowerment-section-3-right-desc ol li {
+  padding: 0px 0px 30px;
+}
+
+.women-empowerment-section-3-bottom-content {
+  margin: 50px 0px;
+}
+
+/* Women Empowerment Page */
+
+/* Sports initiative Page */
+
+.sports-initiative-page-section h2 {
+  margin-bottom: 42px;
+}
+
+.sports-initiative-section-3,
+.sports-initiative-section-2 {
+  position: relative;
+}
+
+.sports-initiative-section-2 h2 {
+  margin: 32px 0px 84px;
+}
+
+.sports-initiative-section-2-img {
+  position: absolute;
+  right: 0;
+  bottom: -15%;
+  width: 450px;
+}
+
+.sports-initiative-section-3-img {
+  position: absolute;
+  left: 0px;
+  top: 50%;
+  transform: translateY(-45%);
+}
+
+.sports-initiative-section-3 {
+  position: relative;
+  margin: 86px 0px 150px;
+}
+
+/* Sports initiative Page */
+
+/* 2 Minute Warning Page */
+
+.minute-warning-section-2-top.sports-initiative-page-section p {
+  text-align: center;
+  width: 85%;
+  margin: 0px auto 50px;
+}
+
+.minutes-warning-section-2-title h2 {
+  margin-bottom: 40px;
+}
+
+.minutes-warning-2-title1 p,
+.minutes-warning-2-title2 p {
+  font-weight: 700;
+  line-height: 35px;
+  margin-bottom: 0px;
+}
+
+.minutes-warning-2-title1 p {
+  text-align: end;
+}
+
+.minutes-warning-2-description hr {
+  border-top: 1px solid #000;
+  width: 100%;
+  margin: 1rem 15px;
+}
+
+.minutes-warning-2-content:nth-child(even) p {
+  font-weight: 700;
+  text-align: end;
+  line-height: 35px;
+}
+
+.minutes-warning-2-content:nth-child(odd) p {
+  line-height: 35px;
+}
+
+.\32 -minutes-warning-image img {
+  width: 100%;
+}
+
+.\32 -minutes-warning-section-3-data h3 {
+  font-size: 30px;
+  line-height: 28px;
+  color: #000;
+  font-weight: 300;
+}
+
+.\32 -minutes-warning-section-3-content {
+  border-bottom: 1px solid #000;
+  margin-bottom: 20px;
+}
+
+.\32 -minutes-warning-section-3-content:last-child {
+  border-bottom: unset;
+}
+
+.\32 -minutes-warning-section-4 {
+  margin-bottom: 50px;
+}
+
+.\32 -minutes-warning-section-4-description ul li {
+  padding: 10px 0px 20px;
+}
+
+/* 2 Minute Warning Page */
+
 /*  RESPONSIVENESS  */
 
 @media (min-width: 1600px) {
@@ -692,6 +916,10 @@ span {
   .container-xl {
     max-width: 1366px;
   }
+
+  .index-section-2-bg {
+    height: 1210px;
+  }
 }
 
 @media screen and (min-width: 1366px) and (max-width: 1439px) {
@@ -702,52 +930,323 @@ span {
   .container-xl {
     max-width: 1280px;
   }
+
+  h1 {
+    font-size: 63px;
+  }
+
+  .index-section-2-bg {
+    height: 1200px;
+  }
+
+  .athlete-section-2-left {
+    margin-bottom: 50px;
+  }
+
+  .athlete-section-2-right-description {
+    transform: translateY(140px);
+  }
+
+  .women-empowerment-section-3-top-content h2 {
+    font-size: 70px;
+  }
 }
 
 @media screen and (max-width: 1365.98px) {
-  h1 {
-    font-size: 64px;
-    line-height: 68px;
+  .navbar_content a {
+    margin: 0px 8px;
   }
+
+  h1 {
+    font-size: 55px;
+    line-height: 67px;
+  }
+
   .index-section-3-right h2 {
     font-size: 56px;
     line-height: 62px;
   }
+
+  .header-banner-description p {
+    font-size: 22px;
+  }
+
+  .index-section-2-bg {
+    height: 1210px;
+  }
+
+  .about-page-section h2 {
+    font-size: 35px;
+    line-height: 48px;
+  }
+
+  .athlete-section-2-top {
+    margin-bottom: 30px;
+  }
+
+  .athlete-section-2-left {
+    margin-bottom: 50px;
+  }
+
+  .athlete-section-2-right-description {
+    transform: translateY(180px);
+  }
+
+  .women-empowerment-section-1-description span {
+    font-size: 85px;
+    line-height: 85px;
+  }
+
+  .women-empowerment-section-1-description h2 {
+    margin-bottom: 30px;
+  }
+
+  .women-empowerment-section-3-right-desc ol li {
+    padding: 0px 0px 25px;
+  }
+
+  .women-empowerment-section-3-top-content h2 {
+    font-size: 56px;
+  }
+
+  .community-advocate-bg-section .index-section-4-content h2 {
+    font-size: 55px;
+    line-height: 55px;
+  }
 }
 
 @media screen and (max-width: 1199.98px) {
+  .header-left-text {
+    font-size: 24px;
+  }
+
+  .navbar_content a {
+    font-size: 12px;
+  }
+
   h1 {
-    font-size: 52px;
+    font-size: 46px;
     line-height: 58px;
+  }
+
+  h2 {
+    font-size: 36px;
+  }
+
+  h3 {
+    font-size: 30px;
+  }
+
+  ul li,
+  ol li,
+  p {
+    font-size: 18px;
+  }
+
+  .header-banner-description p {
+    font-size: 20px;
+  }
+
+  .home-button-white,
+  .home-button-orange {
+    margin-top: 40px;
+  }
+
+  .home-button {
+    margin-top: 20px;
+  }
+
+  .home-button-white a,
+  .home-button a,
+  .home-button-orange a {
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+
+  .index-section-1-top p {
+    font-size: 20px;
+  }
+
+  span {
+    font-size: 50px;
+    line-height: 60px;
+  }
+
+  .index-section-2-left-content {
+    margin-bottom: 15px;
+  }
+
+  .index-section-2-left-contents {
+    padding: 25px 0px;
+  }
+
+  .index-section-2-bg {
+    height: 1080px;
+  }
+
+  .index-section-3-right-description {
+    padding-left: 35px;
   }
 
   .index-section-3-right h2 {
     font-size: 45px;
-    line-height: 47px;
+    line-height: 57px;
   }
 
   .index-section-3-right p {
     padding: 20px 0px;
   }
 
-  .index-section-3 {
-    transform: translateY(-15%);
-    margin-bottom: -4%;
+  .index-section-4-content h2 {
+    font-size: 50px;
+    line-height: 50px;
+  }
+
+  .index-section-5-left-content {
+    padding-right: 20px;
+    width: unset;
+  }
+
+  .index-section-5-left-content h2 {
+    font-size: 50px;
+    line-height: 50px;
+  }
+
+  .footer-story-section-content h2 {
+    font-size: 50px;
+    line-height: 50px;
+  }
+
+  .footer-story-section-content p {
+    font-size: 22px;
+  }
+
+  .footer-top-section p {
+    font-size: 20px;
+  }
+
+  .footer-menu-section p,
+  .footer-menu-section li a,
+  .footer-menu-section a {
+    font-size: 15px;
+  }
+
+  .footer-bottom-section-description a,
+  .footer-bottom-section-description p {
+    font-size: 15px;
+  }
+
+  footer {
+    padding: 60px 0px 0px;
+  }
+
+  .about-page-section h2 {
+    font-size: 30px;
+    line-height: 48px;
+  }
+
+  .athlete-section-2-top {
+    margin-bottom: 20px;
+  }
+
+  .athlete-section-2-bottom .index-section-2-left-desc {
+    margin-right: 50px;
+  }
+
+  .about-page-section h2 {
+    font-size: 34px;
+    line-height: 54px;
+  }
+
+  .sports-initiative-section-2 h2 {
+    margin: 15px 0px 50px;
+  }
+
+  .sports-initiative-section-2-img {
+    bottom: -12%;
+    width: 350px;
+  }
+
+  .sports-initiative-section-3-img {
+    width: 350px;
+  }
+
+  .sports-initiative-section-3 {
+    margin: 86px 0px 70px;
+  }
+
+  .women-empowerment-section-1-description span {
+    font-size: 70px;
+    line-height: 70px;
+  }
+
+  .women-empowerment-section-3-top-content h2 {
+    font-size: 44px;
+  }
+
+  .women-empowerment-section-3-bottom-content {
+    margin: 30px 0px;
+  }
+
+  .women-empowerment-section-1-description h2 {
+    margin-bottom: 20px;
+  }
+
+  .community-advocate-bg-section .index-section-4-content h2 {
+    font-size: 45px;
+    line-height: 45px;
+  }
+
+  .community-advocate-bg-section.footer-bg-image-section
+    .index-section-4-description {
+    bottom: 40px;
+  }
+
+  .community-advocate-bg-section.footer-bg-image-section p {
+    font-size: 16px;
+  }
+
+  .about-section-2-bg {
+    height: 910px;
+  }
+
+  .about-section-2 {
+    padding-bottom: 85px;
+  }
+
+  .about-section-3-right p {
+    width: 90%;
+  }
+
+  .about-section-3 {
+    margin-bottom: 150px;
+  }
+
+  .about-section-4-description span {
+    font-size: 160px;
   }
 }
 
 @media screen and (max-width: 991.98px) {
   .navbar-light {
-    padding: 10px 15px;
+    padding: 10px 0px;
+    margin-top: 10px;
   }
 
   div#navbarMobile {
     display: block !important;
   }
 
-  a.navbar-brand {
-    width: 135px;
-    padding: 0px;
+  .navbar-brand img {
+    height: 64px;
+  }
+
+  .header-bottom-section hr:first-child {
+    width: 42%;
+  }
+
+  .header-bottom-section hr:last-child {
+    width: 42%;
   }
 
   .navbar_content,
@@ -762,6 +1261,9 @@ span {
   }
 
   .toggle-btn {
+    display: flex !important;
+    position: relative;
+    justify-content: flex-end;
     z-index: 9999999999999;
     cursor: pointer;
     margin-bottom: 0px;
@@ -877,7 +1379,7 @@ span {
     left: 15px;
     padding: 10px 0;
     background-color: #000000;
-    padding: 15px;
+    padding: 15px 0px;
     transition: 0.3s;
     text-align: center;
   }
@@ -897,6 +1399,7 @@ span {
     padding: 12px;
     text-align: center;
     color: #fff;
+    font-size: 14px;
   }
 
   ul.sub-menu {
@@ -942,96 +1445,510 @@ span {
   }
 
   h1 {
-    font-size: 44px;
-    line-height: 50px;
+    font-size: 34px;
+    line-height: 48px;
   }
 
-  .index-section-2-left-contents h2 {
-    font-size: 15px;
+  h2 {
+    font-size: 28px;
   }
 
-  .index-section-3-right {
+  h3 {
+    font-size: 23px;
+  }
+
+  ul li,
+  ol li,
+  p {
+    font-size: 16px;
+  }
+
+  .header-banner-description p {
+    font-size: 18px;
+  }
+
+  .home-button-white,
+  .home-button-orange {
+    margin-top: 30px;
+  }
+
+  .home-button-white a,
+  .home-button a,
+  .home-button-orange a {
+    padding: 10px 24px;
+    font-size: 13px;
+  }
+
+  .header-banner-description {
+    bottom: 50px;
+  }
+
+  .index-section-1-top p {
+    font-size: 18px;
+  }
+
+  span {
+    font-size: 45px;
+    line-height: 55px;
+  }
+
+  .index-section-2-left-desc {
+    margin-top: 20px;
     width: 100%;
   }
 
-  .index-section-3-right h2 {
-    font-size: 36px;
-    line-height: 40px;
+  .index-section-2-left-contents {
+    padding: 20px 0px;
+  }
+
+  .index-section-2-left-content:last-child .index-section-2-left-contents {
+    padding-bottom: unset;
+  }
+
+  .index-section-3-right-description {
+    padding-left: 0px;
+    width: unset;
   }
 
   .index-section-3-right p {
-    padding: 15px 0px;
-  }
-
-  .index-section-3 {
-    transform: translateY(-20%);
-    margin-bottom: -7%;
-  }
-}
-
-@media screen and (max-width: 767.98px) {
-  h1 {
-    font-size: 37px;
-    line-height: 42px;
-  }
-
-  .index-section-2 {
-    padding-bottom: 0px;
-  }
-
-  .index-section-3 {
-    transform: translateY(0%);
-    margin-bottom: 0%;
-  }
-
-  .index-section-3-right {
-    margin-top: 20px;
+    padding: 5px 0px;
   }
 
   .index-section-3-right h2 {
     font-size: 28px;
-    line-height: 32px;
-    margin-top: 20px;
+    line-height: 40px;
+  }
+
+  .index-section-2-bg {
+    height: 845px;
+  }
+
+  .index-section-4-bg {
+    height: 380px;
+  }
+
+  .index-section-4-content h2 {
+    font-size: 44px;
+    line-height: 44px;
+  }
+
+  .index-section-5-left-content {
+    padding-right: 0px;
+  }
+
+  .index-section-5-left-content h2 {
+    font-size: 34px;
+    line-height: 44px;
+    margin-bottom: 10px;
+  }
+
+  .button-repeater {
+    gap: 15px;
+  }
+
+  .footer-story-section-content h2 {
+    font-size: 35px;
+    line-height: 35px;
+  }
+
+  .footer-story-section-content p {
+    font-size: 20px;
+  }
+
+  .footer-top-section p {
+    font-size: 17px;
+  }
+
+  .footer-bg-section {
+    padding: 52px 0px 50px;
+  }
+
+  .footer-menu-section li {
+    padding: 0px 0px 10px;
+  }
+
+  .common-section {
+    padding: 35px 0px;
+  }
+
+  .footer-bottom-section {
+    padding: 30px 0px;
+  }
+
+  .about-page-section h2 {
+    font-size: 25px;
+    line-height: 45px;
+  }
+
+  .athlete-section-2-bottom .index-section-2-left-desc {
+    margin-right: 0px;
+  }
+
+  .athlete-section-2-right-description {
+    transform: translateY(280px);
+  }
+
+  .athlete-section-2-top {
+    margin-bottom: 10px;
+  }
+
+  .sports-initiative-page-section h2 {
+    margin-bottom: 25px;
+  }
+
+  .sports-initiative-section-2 h2 {
+    margin: 0px 0px 30px;
+  }
+
+  .sports-initiative-section-2-img {
+    bottom: -10%;
+    width: 290px;
+  }
+
+  .sports-initiative-section-3 {
+    margin: 80px 0px 40px;
+  }
+
+  .sports-initiative-section-3-img {
+    width: 290px;
+  }
+
+  .women-empowerment-section-1-description span {
+    font-size: 54px;
+    line-height: 54px;
+  }
+
+  .community-advocate-page-section .women-empowerment-section-1-description p,
+  .women-empowerment-section-3-bottom-content p,
+  .women-empowerment-section-3-top-content p {
+    width: 100%;
+  }
+
+  .women-empowerment-section-3-top-content h2 {
+    font-size: 35px;
+    margin: 40px 0px;
+  }
+
+  .community-advocate-bg-section .index-section-4-content h2 {
+    font-size: 35px;
+    line-height: 35px;
+  }
+
+  .community-advocate-bg-section.footer-bg-image-section .index-section-4-bg {
+    height: 450px;
+  }
+
+  .about-section-3-right p {
+    width: 100%;
+  }
+
+  .about-section-2-bg {
+    height: 945px;
+  }
+
+  .about-section-2 {
+    padding-bottom: 75px;
+  }
+
+  .about-section-3 {
+    margin-bottom: 100px;
+  }
+
+  .about-section-4-description span {
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width: 767.98px) {
+  .post-header-banner,
+  .header-slider-image,
+  .header-banner-video,
+  .header-banner {
+    height: 420px;
+  }
+
+  .header-left-text {
+    font-size: 17px;
+  }
+
+  .navbar-brand img {
+    height: 54px;
+  }
+
+  h1 {
+    font-size: 34px;
+    line-height: 42px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  ul li,
+  ol li,
+  p {
+    font-size: 13px;
+  }
+
+  .footer-top-section p,
+  .index-section-1-top p,
+  .header-banner-description p {
+    font-size: 15px;
+  }
+
+  span {
+    font-size: 38px;
+    line-height: 48px;
+  }
+
+  .index-section-2-bg {
+    height: 700px;
+  }
+
+  .index-section-2-left-contents {
+    padding: 12px 0px;
+  }
+
+  .index-section-2-left-content:last-child .index-section-2-left-contents {
+    padding-bottom: 12px;
+  }
+
+  .index-section-3-right h2 {
+    font-size: 25px;
+    line-height: 37px;
+    margin-top: 0px;
+  }
+
+  .index-section-3-right {
+    width: unset;
+  }
+
+  .index-section-4-bg {
+    height: 350px;
+  }
+
+  .index-section-5-left {
     margin-bottom: 20px;
   }
 
-  .index-section-3-right p {
-    padding: 0px 0px;
+  .index-section-5-left-content {
+    text-align: left;
   }
 
-  .home-button a {
-    padding: 10px 30px;
+  .footer-story-section-content h2 {
+    font-size: 30px;
+    line-height: 32px;
+  }
+
+  .footer-story-section-content p {
+    font-size: 16px;
+  }
+
+  footer {
+    padding: 40px 0px 0px;
+  }
+
+  .footer-menu-section {
+    justify-content: flex-start;
+    padding: 15px 15px;
+  }
+
+  .footer-center-section {
+    margin-top: 30px;
+  }
+
+  .footer-bg-section {
+    padding: 52px 0px 35px;
+  }
+
+  .footer-bottom-section-left {
+    margin-bottom: 20px;
+  }
+
+  .footer-bottom-section-description a,
+  .footer-bottom-section-description p {
+    font-size: 15px;
+    text-align: center;
+  }
+
+  .athlete-section-2-right-description {
+    transform: translateY(0px);
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .sports-initiative-section-2-img {
+    bottom: 0px;
+    width: 320px;
+    position: relative;
+    margin-left: auto;
+    display: block;
+    padding-bottom: 30px;
+  }
+
+  .sports-initiative-section-3-img {
+    width: 320px;
+    position: relative;
+    top: unset;
+    transform: translateY(0px);
+  }
+
+  .sports-initiative-section-3 {
+    margin: 10px 0px 40px;
+  }
+
+  .women-empowerment-section-3-left {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .women-empowerment-section-3-top-content h2 {
+    font-size: 32px;
+  }
+
+  .community-advocate-bg-section.footer-bg-image-section p {
     font-size: 13px;
+  }
+
+  .about-section-2 {
+    padding-top: 35px;
+    padding-bottom: 60px;
+  }
+
+  .about-section-2-bg {
+    height: 830px;
+  }
+
+  .about-section-3-left {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .about-section-4-description span {
+    font-size: 110px;
+  }
+
+  .about-section-3 {
+    margin-bottom: 90px;
   }
 }
 
 @media screen and (max-width: 575px) {
-  .index-header-banner {
-    height: 420px;
-    background-position: center;
+  .index-section-4-content h2 {
+    font-size: 36px;
+    line-height: 42px;
   }
 
-  h1 {
-    font-size: 33px;
-    line-height: 38px;
+  .footer-story-section-content h2 {
+    font-size: 26px;
+    line-height: 28px;
+  }
+
+  .women-empowerment-section-3-top-content h2 {
+    font-size: 26px;
+  }
+
+  .women-empowerment-section-1-description span {
+    font-size: 48px;
+    line-height: 48px;
+  }
+
+  .about-section-3 {
+    margin-bottom: 70px;
+  }
+
+  .about-section-4-description span {
+    font-size: 95px;
   }
 }
 
 @media screen and (max-width: 480px) {
+  .header-left-text {
+    font-size: 15px;
+  }
+
   h1 {
-    font-size: 26px;
+    font-size: 30px;
+    line-height: 34px;
+  }
+
+  .home-button-white,
+  .home-button-orange {
+    margin-top: 25px;
+  }
+
+  span {
+    font-size: 34px;
+    line-height: 42px;
+  }
+
+  .index-section-4-content h2 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .footer-story-section-content h2 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  .footer-story-section-content p {
+    font-size: 14px;
+  }
+
+  .footer-top-section p {
+    margin-bottom: 30px;
+  }
+
+  .about-page-section h2 {
+    font-size: 24px;
+    line-height: 34px;
+  }
+
+  .athlete-section-2-left {
+    margin-bottom: 40px;
+  }
+
+  .sports-initiative-section-2-img {
+    width: 280px;
+  }
+
+  .sports-initiative-section-3-img {
+    width: 280px;
+  }
+
+  .women-empowerment-section-1-description span {
+    font-size: 31px;
+    line-height: 31px;
+  }
+
+  .women-empowerment-section-3-bottom-content {
+    margin: 20px 0px 30px;
+  }
+
+  .community-advocate-bg-section .index-section-4-content h2 {
+    font-size: 24px;
     line-height: 32px;
   }
 
-  .index-section-2-left-content {
-    font-size: 18px;
+  .about-section-2-bg {
+    height: 1040px;
   }
 
-  .index-section-3-right h2 {
-    font-size: 20px;
-    line-height: 26px;
-    margin-top: 15px;
-    margin-bottom: 15px;
+  .about-section-3-left {
+    margin-bottom: 20px;
+  }
+
+  .about-section-4-description span {
+    font-size: 70px;
+  }
+
+  .about-section-3 {
+    margin-bottom: 60px;
   }
 }
 

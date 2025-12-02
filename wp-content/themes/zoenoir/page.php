@@ -3,15 +3,19 @@ get_header(); ?>
 <?php if (have_posts()) : while (have_posts()) : the_post(); ?>
 
 
-        <div class="container">
-            <div class="row gospel-section-desc page-section">
-                <div class="col-md-12 page-section-content">
-                    <?php the_content(); ?>
+<div class="about-page-section">
+    <div class="about-section-1">
+        <div class="common-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 mx-auto">
+                        <?php the_content();?>
+                    </div>
                 </div>
             </div>
         </div>
-
-        <?php get_template_part("footer-bottom"); ?>
+    </div>
+</div>
 
 
 <?php endwhile;

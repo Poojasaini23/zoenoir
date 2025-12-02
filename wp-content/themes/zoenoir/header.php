@@ -28,7 +28,7 @@
     <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory'); ?>/css/slick.css" />
     <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory'); ?>/css/slick-theme.css" />
     <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory');?>/css/jquery.fancybox.css" />
-    <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory'); ?>/css/style.css?v=1.3" />
+    <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory'); ?>/css/style.css?v=1.4" />
 
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
         integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
@@ -51,12 +51,12 @@
         <div class="container">
             <nav class="navbar navbar-expand-lg navbar-light">
                 <div class="row w-100 mx-0">
-                    <div class="col-md-6 px-0">
+                    <div class="col-md-6 col-7 px-0">
                         <div class="header-left-text">
                             <?php the_field("header_text", "options");?>
                         </div>
                     </div>
-                    <div class="col-md-6 pl-5 pr-0">
+                    <div class="col-md-6 col-5 pl-md-5 pr-0">
                         <input type="checkbox" id="toggle" style="display:none;">
                         <label class="toggle-btn toggle-btn__cross" for="toggle" style="display:none;">
                             <div class="cross-btn-image">
